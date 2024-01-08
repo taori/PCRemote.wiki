@@ -1,0 +1,1 @@
+.\publishapk.ps1 -PublishFilePath C:\"Program Files (x86)"\Amusoft\"PC Remote"\web\wwwroot\app.apk
